@@ -46,9 +46,10 @@ public repository [`fitty-ai`](https://github.com/IvanBurenin/fitty-ai).
 
 ## Languages
 
-The landing page switches between the same six languages as the Mini App. The
-choice is saved in `localStorage`, can be shared with `?lang=ru`, and updates the
-page copy, screenshots, `<html lang>`, title, description and Open Graph locale.
+The landing page switches between the same six languages as the Mini App.
+English is the default for first-time visitors; the choice is saved in
+`localStorage`, can be shared with `?lang=ru`, and updates the page copy,
+screenshots, `<html lang>`, title, description and Open Graph locale.
 
 Screenshots for each language live in `public/screens/<lang>/`.
 
